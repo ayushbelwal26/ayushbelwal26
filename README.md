@@ -28,6 +28,7 @@
 | Event | Role | Result |
 |---|---|---|
 | 🏛️ Claw & Shield Hackathon, Tryst (IIT Delhi) | Frontend Developer | 🥈 2nd Place |
+| 🏛️ Codesprint Hackathon, UPES Dehradun| ML Engineer | 🥈 Best innovation award |
 
 </div>
 
